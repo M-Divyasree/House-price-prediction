@@ -1,19 +1,12 @@
-\### House Price Prediction
+**House Price Prediction**
 
-
-
-\## Overview
+**Overview**
 
 it is a data-driven house price prediction project that estimates residential property prices in Chennai based on key property features.
 
-
-
 The project combines data preprocessing, regression modelling, and an interactive Streamlit interface to provide estimated property prices.
 
-
-
-\## Objectives
-
+**Objectives**
 \- Estimate house prices using property details.
 
 \- Analyze the impact of location on property prices.
@@ -23,8 +16,7 @@ The project combines data preprocessing, regression modelling, and an interactiv
 \- Build an interactive and user-friendly prediction system.
 
 
-
-\## Technologies Used
+ **Technologies Used**
 
 \- Python
 
@@ -37,13 +29,9 @@ The project combines data preprocessing, regression modelling, and an interactiv
 \- Joblib
 
 
-
-\## Dataset Description
-
-
+ **Dataset Description**
 
 The dataset contains 500 Chennai property records with the following features:
-
 
 
 | Feature | Description |
@@ -61,10 +49,7 @@ The dataset contains 500 Chennai property records with the following features:
 | Price\_INR | Property price in Indian Rupees |
 
 
-
-\## Methodology
-
-
+**Methodology**
 
 1\. Data collection and preprocessing.
 
@@ -83,10 +68,7 @@ The dataset contains 500 Chennai property records with the following features:
 8\. Evaluating model performance.
 
 
-
-\## Model Performance
-
-
+ **Model Performance**
 
 | Evaluation Metric | Result |
 
@@ -97,14 +79,9 @@ The dataset contains 500 Chennai property records with the following features:
 | R² Score | 0.5398 |
 
 
-
 \*Evaluation is based on one 80/20 train-test split. Predictions are estimates and may differ from actual market prices.\*
 
-
-
-\## Key Features
-
-
+**Key Features**
 
 \- Interactive house price prediction.
 
